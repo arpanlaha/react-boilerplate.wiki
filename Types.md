@@ -1,5 +1,3 @@
-# Types
-
 As this boilerplate operates in `strict` mode by default, types are required to be fed into components for custom props or state, and all function return types must be specified. Oftentimes, a type you want to use will fall into one of three categories:
 
 - A base TypeScript type (`string`, `boolean`, `Error`) - primitives will be lowercase while objects will be uppercase.

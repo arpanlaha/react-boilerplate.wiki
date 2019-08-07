@@ -1,5 +1,3 @@
-# Dependencies
-
 The following dependencies are introduced by writing in TypeScript:
 
 ## `typescript`
