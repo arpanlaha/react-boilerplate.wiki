@@ -3,5 +3,5 @@
 - [[Home]]
 - [[Typescript]]
   - [[Types]]
-  - [Dependencies]]
+  - [[Dependencies]]
 - [[ESLint]]
